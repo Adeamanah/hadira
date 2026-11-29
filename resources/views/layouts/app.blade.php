@@ -35,7 +35,7 @@
         </main>
 
         <footer class="page-foot">
-            <span>© 2026 Circle Attendance. Semua hak dilindungi.</span>
+            <span>© 2026 Hadira. Semua hak dilindungi.</span>
             <span>Waktu Indonesia Barat (WIB)</span>
         </footer>
     </div>
