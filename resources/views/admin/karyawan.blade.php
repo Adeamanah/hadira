@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('title', 'Kelola Karyawan — Haidira')
+@section('title', 'Kelola Karyawan — Hadira')
 @section('heading', 'Kelola Karyawan')
 @section('subheading', 'Kelola data dan akses seluruh karyawan di satu tempat.')
 
