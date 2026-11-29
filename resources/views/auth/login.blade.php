@@ -1,5 +1,5 @@
 @extends('layouts.base')
-@section('title', 'Masuk — Circle Attendance')
+@section('title', 'Masuk — Hadira')
 
 @section('body')
 <div class="login">
@@ -50,10 +50,10 @@
 
             <button type="submit" class="btn btn-primary btn-block"><x-icon name="arrow-right" :size="18" />Masuk</button>
             <a href="#" class="admin-link"><x-icon name="shield" :size="16" />Masuk sebagai Admin</a>
-            <p class="login-note">Belum punya akun? Hubungi HR untuk mendapatkan akses Circle Attendance perusahaanmu.</p>
+            <p class="login-note">Belum punya akun? Hubungi HR untuk mendapatkan akses Hadira perusahaanmu.</p>
         </form>
 
-        <p class="login-copy">© 2026 Circle Attendance · Kebijakan Privasi</p>
+        <p class="login-copy">© 2026 Hadira · Kebijakan Privasi</p>
     </section>
 </div>
 @endsection
